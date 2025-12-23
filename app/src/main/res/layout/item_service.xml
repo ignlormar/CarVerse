@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardElevation="@dimen/card_elevation_min"
+    android:layout_margin="@dimen/margin_medium"
+    app:cardCornerRadius="@dimen/card_radius">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="145dp">
+
+        <TextView
+            android:id="@+id/tvTituloCard"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/tv_nombre_servicio"
+            android:textAppearance="@style/TextAppearance.MaterialComponents.Headline6"
+            android:layout_margin="@dimen/margin_medium"
+            android:maxLines="1"
+            android:ellipsize="end"
+            app:layout_constraintBottom_toTopOf="@id/logoServicio"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/tvDistaciaCard"/>
+
+        <TextView
+            android:id="@+id/tvDistaciaCard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tv_ejemplo_distancia"
+            android:textAppearance="@style/TextAppearance.MaterialComponents.Headline6"
+            app:layout_constraintBottom_toBottomOf="@id/tvTituloCard"
+            app:layout_constraintEnd_toEndOf="@id/tvDieselPrecio"/>
+
+        <ImageView
+            android:id="@+id/logoServicio"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/ic_gas_station"
+            android:layout_margin="@dimen/margin_medium"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:tint="@color/light_gray" />
+
+        <TextView
+            android:id="@+id/tvDieselFijo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/margin_min"
+            app:layout_constraintEnd_toStartOf="@id/tvDieselPrecio"
+            app:layout_constraintBottom_toBottomOf="@id/tvDieselPrecio"
+            android:text="@string/tv_dieselFijo"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvDieselPrecio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tv_ejemplo_diesel"
+            android:layout_marginEnd="@dimen/margin_medium"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/logoServicio"
+            app:layout_constraintBottom_toTopOf="@id/tvGasolinaPrecio"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvGasolinaFijo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tv_gasolinaFijo"
+            app:layout_constraintEnd_toEndOf="@id/tvDieselFijo"
+            app:layout_constraintBottom_toBottomOf="@id/tvGasolinaPrecio"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvGasolinaPrecio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/tv_ejemplo_gasolina"
+            android:layout_marginEnd="@dimen/margin_medium"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="@id/logoServicio"
+            app:layout_constraintTop_toBottomOf="@id/tvDieselPrecio"
+            android:textStyle="bold"/>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

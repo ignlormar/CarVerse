@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_home"
+        android:icon="@drawable/ic_home"
+        android:title="@string/action_home_text"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/action_services"
+        android:icon="@drawable/ic_gas_station"
+        android:title="@string/action_services_text"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/action_perfil"
+        android:icon="@drawable/ic_account"
+        android:title="@string/action_perfil_text"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/action_ajustes"
+        android:icon="@drawable/ic_settings"
+        android:title="Ajustes"
+        app:showAsAction="ifRoom"/>
+</menu>

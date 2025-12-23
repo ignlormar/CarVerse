@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="sombreado_card">#80000000</color>
+    <color name="light_gray">#BDBDBD</color>
+    <color name="red_logout">#D32F2F</color>
+    <color name="cv_primary">#FF9F1C</color>
+    <color name="cv_primary_dark">#E67E00</color>
+    <color name="cv_secondary">#FFC857</color>
+    <color name="cv_background">#F5F6F8</color>
+    <color name="cv_surface">#FFFFFF</color>
+    <color name="cv_on_primary">#1C1C1E</color>
+    <color name="cv_on_background">#1C1C1E</color>
+    <color name="cv_on_surface">#1C1C1E</color>
+    <color name="cv_text_secondary">#6B6B6B</color>
+    <color name="cv_nav_selected_bg">#FFF1D6</color>
+    <color name="cv_nav_bg">#FFFFFF</color>
+    <color name="cv_nav_unselected">#6B6B6B</color>
+    <color name="cv_error">#E53935</color>
+    <color name="cv_on_error">#FFFFFF</color>
+</resources>

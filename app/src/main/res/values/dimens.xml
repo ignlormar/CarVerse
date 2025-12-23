@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="login_radius">20dp</dimen>
+    <dimen name="default_card_elevation">8dp</dimen>
+    <dimen name="margin_min">15dp</dimen>
+    <dimen name="ts_bienvenida">28sp</dimen>
+    <dimen name="btn_radius">50dp</dimen>
+    <dimen name="card_elevation_min">3dp</dimen>
+    <dimen name="margin_medium">25dp</dimen>
+    <dimen name="card_radius">12dp</dimen>
+    <dimen name="card_height">200dp</dimen>
+    <dimen name="secondary_textSize_card">16sp</dimen>
+    <dimen name="margin_fab">55dp</dimen>
+    <dimen name="btn_volver">44dp</dimen>
+</resources>

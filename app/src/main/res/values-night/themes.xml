@@ -1,0 +1,23 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.CarVerse" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cv_primary</item>
+        <item name="colorOnPrimary">@color/cv_on_primary</item>
+        <item name="colorPrimaryContainer">@color/cv_secondary</item>
+        <item name="colorOnPrimaryContainer">@color/cv_on_primary</item>
+        <item name="colorSecondaryContainer">@color/cv_nav_selected_bg</item>
+        <item name="colorOnSecondaryContainer">@color/cv_primary</item>
+        <item name="android:colorBackground">@color/cv_background</item>
+        <item name="colorSurface">@color/cv_surface</item>
+        <item name="colorOnBackground">@color/cv_on_background</item>
+        <item name="colorOnSurface">@color/cv_on_surface</item>
+        <item name="colorOnSurfaceVariant">#B0B0B0</item>
+        <item name="colorError">@color/cv_error</item>
+        <item name="colorOnError">@color/cv_on_error</item>
+        <item name="android:statusBarColor">@color/cv_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.CarVerse" parent="Base.Theme.CarVerse" />
+
+</resources>
